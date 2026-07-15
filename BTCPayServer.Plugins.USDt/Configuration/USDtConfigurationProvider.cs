@@ -268,7 +268,7 @@ public static class USDtConfigurationProvider
                     $"{Constants.USDtCurrency}_BTC = USD_BTC",
                     $"{Constants.USDtCurrency}_X = {Constants.USDtCurrency}_BTC * BTC_X"
                 ],
-                Divisibility = 6,
+                Divisibility = 18,
                 SmartContractAddress = "0x55d398326f99059fF775485246999027B3197955",
                 JsonRpcUri = new Uri("https://bsc-dataseed.bnbchain.org"),
                 BlockExplorerLink = "https://bscscan.com/tx/{0}",
@@ -286,7 +286,7 @@ public static class USDtConfigurationProvider
                     $"{Constants.USDtCurrency}_USD = 1",
                     $"{Constants.USDtCurrency}_X = {Constants.USDtCurrency}_BTC * BTC_X"
                 ],
-                Divisibility = 6,
+                Divisibility = 18,
                 SmartContractAddress = "0x0000000000000000000000000000000000000000",
                 JsonRpcUri = new Uri("https://bsc-testnet-dataseed.bnbchain.org"),
                 BlockExplorerLink = "https://testnet.bscscan.com/tx/{0}",
